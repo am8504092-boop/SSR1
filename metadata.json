@@ -1,0 +1,5 @@
+{
+  "name": "AI Browser Assistant",
+  "description": "An AI-powered assistant that helps you navigate the web by providing step-by-step instructions. Chat with the AI on the left and see the web page on the right.",
+  "requestFramePermissions": []
+}
